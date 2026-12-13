@@ -6,12 +6,5 @@
     "shares": 13.579e9,
     "sharesSource": "SpaceX Q3 2026 8-K EX-99.1: 8,240M Class A + 5,339M Class B outstanding at Sep 30, 2026",
     "ipoPrice": 135
-  },
-  "tsla": {
-    "price": 378.03,
-    "shares": 3949547394,
-    "marketCap": 1.493e12,
-    "source": "https://finance.yahoo.com/quote/TSLA/history/",
-    "note": "Oct 12, 2026 close $378.03 (Yahoo Finance) x 3,949,547,394 shares (Tesla Q2 2026 10-Q cover) = $1.493T"
   }
 }
