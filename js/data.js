@@ -9,6 +9,7 @@ window.SRC = {
   k814: { t: 'SpaceX 8-K, Aug 14, 2026 (SEC)', u: 'https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm' },
   f14: { t: 'SpaceX: Starship Flight 14 page', u: 'https://www.spacex.com/launches/starship-flight-14/' },
   nsf: { t: 'NASASpaceflight, Oct 9, 2026 (press)', u: 'https://www.nasaspaceflight.com/2026/10/ship-40-returns-ship-42-more-testing/' },
+  f16net: { t: 'The Space Road, updated Dec 13, 2026: Flight 16 NET Dec 20 from updated FAA airspace notices read by NASASpaceflight and SpaceNotices on Dec 11; SpaceX has not announced a date (press)', u: 'https://thespaceroad.com/launches/next-starship-launch/' },
   aishift: { t: 'AI Shift News on the FAA planning slide, Oct 9, 2026 (press)', u: 'https://aishiftnews.ca/news/starship-flight-15-now-says-nov-8-on-the-faas-planning-slides-three-weeks-later-than-before-with-ship-42s-engines-back-out/' },
   web: { t: 'Reuters terms via Web & IT News, Oct 9, 2026 (press)', u: 'https://www.webanditnews.com/2026/10/09/spacexs-29-billion-google-compute-pact-faces-early-tests-as-orbital-ai-ambitions-loom/' },
   pro: { t: 'Proactive Investors on UBS / consensus (press)', u: 'https://www.proactiveinvestors.com/companies/news/1099327/spacex-ai-deals-drive-ubs-revenue-forecast-above-consensus-1099327.html' },
@@ -45,12 +46,12 @@ window.SRC = {
   spacecom15: { t: 'Space.com, Nov 15, 2026: Flight 15 ship catch; booster diverted after a low-fuel alarm (press)', u: 'https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-spacexs-starship-after-epic-flight-15-chopsticks-catch' },
   spacecom15launch: { t: 'Space.com, Nov 13, 2026: Flight 15 liftoff 4:47 p.m. CT; booster catch aborted (press)', u: 'https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-15-chopsticks-double-catch-super-heavy-ship' },
   sfn15: { t: 'Spaceflight Now: Flight 15 liftoff 4:47 p.m. CST Nov 13; ship catch 3:20 p.m. CST Nov 14; booster diverted (press)', u: 'https://spaceflightnow.com/2026/11/13/live-coverage-starship-flight-15-attempts-to-recover-full-vehicle-in-double-launch-pad-catch/' },
-  sxlaunches: { t: 'SpaceX launches list (checked Nov 19, 2026): Flight 15 complete; no Flight 16 mission page', u: 'https://www.spacex.com/launches/' },
+  sxlaunches: { t: 'SpaceX launches list (checked Dec 13, 2026): Flight 15 complete; no Starship Flight 16 mission listed', u: 'https://www.spacex.com/launches/' },
   q310q: { t: 'SpaceX Q3 2026 10-Q, filed Oct 22, 2026 (SEC EDGAR index)', u: 'https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/0001628280-26-066880-index.htm' }
 };
 
 /* Scenario anchors (OPINION) */
-window.ANCHORS = { spot: 139.11, shares: 13.579e9, b3m: 210, n3m: 165, m3m: 118, b3y: 275.03, n3y: 138.15, m3y: 52, b3yDesk: 310, n3yDesk: 145, orbStrip: { bull: 500e9, neutral: 100e9, bear: 0 },
+window.ANCHORS = { spot: 144.76, shares: 13.579e9, b3m: 210, n3m: 165, m3m: 118, b3y: 275.03, n3y: 138.15, m3y: 52, b3yDesk: 310, n3yDesk: 145, orbStrip: { bull: 500e9, neutral: 100e9, bear: 0 },
   sh3y: { bull: 14.3e9, neutral: 14.6e9, miss: 15.2e9 }, shRaise: 13.98e9 };
 
 /* Downside bucket hits (downside estimates) */
@@ -106,12 +107,12 @@ window.EVENTS = [
    factSrc: ['s424'],
    o: { miss: 'A weak print plus the unlock pushes the stock to a close below $135 on heavy volume within five trading days of the unlock.', neutral: 'Supply caps the stock in its September range.', bull: 'A strong print soaks up the supply.' },
    confirm: 'Price and volume two trading days after the Q3 release' },
- { id: 'L3', act: 2, theme: 'vault', title: '180-day lock-up ends', date: 'Tue Dec 8, 2026', sort: '2026-12-08', src: ['s424'],
+ { id: 'L3', act: 2, theme: 'vault', title: '180-day lock-up ends', date: 'Tue Dec 8, 2026 (unlocked after the close; five-day window ends Mon Dec 14, 2026)', sort: '2026-12-08', src: ['s424'],
    group: 'near', w: 0.06, bucket: 'capital', missHit: -0.17,
-   fact: 'Up to <b>797.6M shares</b> (the early-release condition was not met: closes were about $108–$125 in the 10 trading days to the Aug 4 Q2 results, below the $175.50 trigger) (prospectus pp. 259–260; market price history).',
+   fact: 'Up to <b>797.6M shares</b> became eligible for sale after the close on Tue Dec 8 (the early-release condition was not met: closes were about $108–$125 in the 10 trading days to the Aug 4 Q2 results, below the $175.50 trigger) (prospectus pp. 259–260; market price history). “Up to” means allowed to sell, not sold: we found no filing that says how many shares were sold. <b>Result so far:</b> closes of $135.13 (Dec 8), $137.98 (Dec 9), $139.22 (Dec 10) and $144.76 (Dec 11), none below the $135 Miss line. Final result after the Mon Dec 14 close.',
    factSrc: ['s424'],
    o: { miss: 'The stock closes below $135 within five trading days of the unlock (Tue Dec 8 to Mon Dec 14).', neutral: 'Holds its range.', bull: 'Holds above $150 through Dec 8; supply absorbed.' },
-   confirm: 'Price Tue Dec 8 to Mon Dec 14' },
+   confirm: 'Price Tue Dec 8 to Mon Dec 14 (Dec 8–11 closes in; Dec 14 pending)' },
  { id: 'L4', act: 2, theme: 'orbit', title: 'Starlink pricing power', date: 'FY2027 annual report, about Feb 2028 (our estimate; date not set)', sort: '2028-02-28', src: ['q10'],
    group: 'long', w: 0.12, bucket: 'conn', missHit: -0.166,
    fact: 'Starlink had <b>13.6M consumer subscribers</b> at Sep 30 (12.0M at Jun 30; 7.2M a year earlier) and consumer ARPU of <b>$69</b>/month (up from $66 in Q2; $83 a year earlier). Connectivity revenue was <b>$5.25B</b> in Q3 (Q2 $4.29B; Q3 2025 $3.10B).',
@@ -125,12 +126,12 @@ window.EVENTS = [
    factSrc: ['f15', 'spacecom15', 'spacecom15launch', 'sfn15'],
    o: { miss: 'Anomaly, or no Flight 15 by Dec 31. Every later gate slips.', neutral: 'Flies cleanly with ocean recoveries; no catch.', bull: 'Clean flight and recovered hardware: reuse is on the clock.' },
    confirm: 'Flight 15 (flown): ship catch confirmed; booster catch aborted (SpaceX, checked Nov 19, 2026)' },
- { id: 'G2', act: 3, gate: 2, theme: 'orbit', title: 'Gate 2: Starlink V3 deployment becomes routine (Flight 16)', date: 'Date not set by SpaceX (no mission page; launches list checked Nov 19, 2026). October press reports of an FAA planning slide listed no earlier than Dec 10, 2026, possibly from LC-39A (NSF, Oct 9)', sort: '2026-12-10', src: ['nsf', 'sxlaunches', 'aishift'],
+ { id: 'G2', act: 3, gate: 2, theme: 'orbit', title: 'Gate 2: Starlink V3 deployment becomes routine (Flight 16)', date: 'Date not set by SpaceX (no Flight 16 mission on its launches list, checked Dec 13, 2026). Press reading updated FAA airspace notices reports no earlier than Dec 20, 2026 (Dec 11); earlier press listed Dec 10 and Dec 16', sort: '2026-12-20', src: ['f16net', 'sxlaunches', 'nsf', 'aishift'],
    group: 'near', w: 0.16, bucket: 'starship',
-   fact: 'SpaceX expects up to <b>60 V3 satellites</b> per Starship launch, each designed for <b>1 Tbps</b> of downlink (prospectus). SpaceX says that is about <b>20x</b> a Falcon 9 load (press quoting SpaceX). SpaceX has not announced a Flight 16 date or posted a mission page (launches list checked Nov 19, 2026). October press reports of an FAA planning slide listed no earlier than Dec 10, 2026, possibly from LC-39A (NSF); that remains an unofficial planning figure, not a SpaceX confirmation.',
-   factSrc: ['s424', 'spacecom', 'sxlaunches', 'nsf'],
+   fact: 'SpaceX expects up to <b>60 V3 satellites</b> per Starship launch, each designed for <b>1 Tbps</b> of downlink (prospectus). SpaceX says that is about <b>20x</b> a Falcon 9 load (press quoting SpaceX). SpaceX has not announced a Flight 16 date or posted a mission page (launches list checked Dec 13, 2026). Press reading updated FAA airspace notices reports no earlier than Dec 20, 2026 (earlier press listed Dec 10 and Dec 16); that is an unofficial figure, not a SpaceX confirmation.',
+   factSrc: ['s424', 'spacecom', 'sxlaunches', 'f16net'],
    o: { miss: 'Mishap investigation pushes Starlink flights into mid-2027.', neutral: 'Flies, but cadence stays slow into 2027.', bull: 'Second operational V3 deployment; a regular cadence starts.' },
-   confirm: 'Flight 16 itself (no official SpaceX date as of Nov 19, 2026; October press listed NET Dec 10)' },
+   confirm: 'Flight 16 itself (no official SpaceX date as of Dec 13, 2026; press lists NET Dec 20)' },
  { id: 'G3', act: 3, gate: 3, theme: 'launch', title: 'Gate 3: outside customers fly on Starship', date: 'Date not set', sort: '2027-09-01', src: ['q10'],
    group: 'long', w: 0.10, bucket: 'starship',
    fact: 'To date all Starship launches are classified as internal (10-Q). Space segment revenue was <b>$1.77B</b> in Q3 (up 84% from $0.96B in Q2; Q3 8-K); the first Falcon 9 (2010) cut launch cost to about $2,700/kg, about 85% below the $18,500/kg historical average (prospectus citing NASA).',
