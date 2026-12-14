@@ -50,7 +50,7 @@ window.SRC = {
 };
 
 /* Scenario anchors (OPINION) */
-window.ANCHORS = { spot: 144.76, shares: 13.579e9, b3m: 210, n3m: 165, m3m: 118, b3y: 275.03, n3y: 138.15, m3y: 52, b3yDesk: 310, n3yDesk: 145, orbStrip: { bull: 500e9, neutral: 100e9, bear: 0 },
+window.ANCHORS = { spot: 146.95, shares: 13.579e9, b3m: 210, n3m: 165, m3m: 118, b3y: 275.03, n3y: 138.15, m3y: 52, b3yDesk: 310, n3yDesk: 145, orbStrip: { bull: 500e9, neutral: 100e9, bear: 0 },
   sh3y: { bull: 14.3e9, neutral: 14.6e9, miss: 15.2e9 }, shRaise: 13.98e9 };
 
 /* Downside bucket hits (downside estimates) */
@@ -106,12 +106,12 @@ window.EVENTS = [
    factSrc: ['s424'],
    o: { miss: 'A weak print plus the unlock pushes the stock to a close below $135 on heavy volume within five trading days of the unlock.', neutral: 'Supply caps the stock in its September range.', bull: 'A strong print soaks up the supply.' },
    confirm: 'Price and volume two trading days after the Q3 release' },
- { id: 'L3', act: 2, theme: 'vault', title: '180-day lock-up ends', date: 'Tue Dec 8, 2026 (unlocked after the close; five-day window ends Mon Dec 14, 2026)', sort: '2026-12-08', src: ['s424'],
+ { id: 'L3', act: 2, theme: 'vault', title: '180-day lock-up ends', date: 'Tue Dec 8, 2026 (unlocked after the close; five-day window ended Mon Dec 14, 2026)', sort: '2026-12-08', src: ['s424'],
    group: 'near', w: 0.06, bucket: 'capital', missHit: -0.17,
-   fact: 'Up to <b>797.6M shares</b> became eligible for sale after the close on Tue Dec 8 (the early-release condition was not met: closes were about $108–$125 in the 10 trading days to the Aug 4 Q2 results, below the $175.50 trigger) (prospectus pp. 259–260; market price history). “Up to” means allowed to sell, not sold: we found no filing that says how many shares were sold. <b>Result so far:</b> closes of $135.13 (Dec 8), $137.98 (Dec 9), $139.22 (Dec 10) and $144.76 (Dec 11), none below the $135 Miss line. Final result after the Mon Dec 14 close.',
+   fact: 'Up to <b>797.6M shares</b> became eligible for sale after the close on Tue Dec 8 (the early-release condition was not met: closes were about $108–$125 in the 10 trading days to the Aug 4 Q2 results, below the $175.50 trigger) (prospectus pp. 259–260; market price history). “Up to” means allowed to sell, not sold: we found no filing that says how many shares were sold. <b>Result:</b> closes of $135.13 (Dec 8), $137.98 (Dec 9), $139.22 (Dec 10), $144.76 (Dec 11) and $146.95 (Dec 14), none below the $135 Miss line, so the Miss did not occur. SPCX rose 8.7% from the Dec 8 close to the Dec 14 close (market data, not an exchange record).',
    factSrc: ['s424'],
    o: { miss: 'The stock closes below $135 within five trading days of the unlock (Tue Dec 8 to Mon Dec 14).', neutral: 'Holds its range.', bull: 'Holds above $150 through Dec 8; supply absorbed.' },
-   confirm: 'Price Tue Dec 8 to Mon Dec 14 (Dec 8–11 closes in; Dec 14 pending)' },
+   confirm: 'Price Tue Dec 8 to Mon Dec 14 (Dec 8–14 closes all in)' },
  { id: 'L4', act: 2, theme: 'orbit', title: 'Starlink pricing power', date: 'FY2027 annual report, about Feb 2028 (our estimate; date not set)', sort: '2028-02-28', src: ['q10'],
    group: 'long', w: 0.12, bucket: 'conn', missHit: -0.166,
    fact: 'Starlink had <b>13.6M consumer subscribers</b> at Sep 30 (12.0M at Jun 30; 7.2M a year earlier) and consumer ARPU of <b>$69</b>/month (up from $66 in Q2; $83 a year earlier). Connectivity revenue was <b>$5.25B</b> in Q3 (Q2 $4.29B; Q3 2025 $3.10B).',

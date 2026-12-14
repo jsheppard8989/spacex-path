@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-11 close (America/Chicago)",
+  "asOf": "2026-12-14 close (America/Chicago)",
   "spcx": {
-    "price": 144.76,
-    "priceSource": "Yahoo Finance chart API (SPCX, NasdaqGS), Fri Dec 11, 2026 regular-session close $144.76, pulled Sun Dec 13, 2026; matches Robinhood regular-session daily bar close $144.76 and StockAnalysis (S&P Global) close $144.76 (market data, not an exchange record)",
+    "price": 146.95,
+    "priceSource": "Yahoo Finance chart API (SPCX, NasdaqGS), Mon Dec 14, 2026 regular-session close $146.95, pulled Mon Dec 14, 2026 after the close; matches Google Finance and StockAnalysis (S&P Global) close $146.95 (market data, not an exchange record)",
     "shares": 13.579e9,
     "sharesSource": "SpaceX Q3 2026 8-K EX-99.1: 8,240M Class A + 5,339M Class B outstanding at Sep 30, 2026",
     "ipoPrice": 135

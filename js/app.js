@@ -7,7 +7,7 @@
   const pct = x => (x >= 0 ? '+' : '') + (x * 100).toFixed(1) + '%';
   const L = { near: { bull: Math.log(A.b3m / A.spot), neutral: Math.log(A.n3m / A.spot) }, long: { bull: Math.log(A.b3y / A.b3m), neutral: Math.log(A.n3y / A.n3m) } };
   const srcLinks = keys => (keys || []).map(k => SRC[k] ? '<a href="' + SRC[k].u + '" target="_blank" rel="noopener">' + SRC[k].t + '</a>' : '').join(' · ');
-  let PR = { spcx: { price: 144.76, shares: 13.579e9 }, asOf: '2026-12-11 close (America/Chicago)' };
+  let PR = { spcx: { price: 146.95, shares: 13.579e9 }, asOf: '2026-12-14 close (America/Chicago)' };
   let picks = {}, side = null, cur = null, busy = false, showEnd = false;
 
   /* ---------- prices (local data file; embedded fallback for file://) ---------- */
@@ -326,7 +326,7 @@
       if (seg === seq.length && $('#fEndNum')) { $('#fEndNum').textContent = (elonUsed && elonActive() ? 'Elon\u2019s plan, scenario if his targets are hit. ' : '') + 'Final scenario price ' + fmtP(fr.price) + ' · market cap ' + fmtC(fr.cap) + ' · of which orbital add-on +' + fmtP(fr.orbPS) + ' (scenario).'; }
       $('#fPrice').textContent = fmtP(pr.price); $('#fCap').textContent = fmtC(pr.cap); $('#fBar').style.transform = 'scaleX(' + (t / total).toFixed(4) + ')';
       if (seg !== last) { last = seg;
-        if (seg === -1) { $('#fStep').textContent = 'Start · Dec 11, 2026 close'; $('#fCapn').innerHTML = '<b>Liftoff.</b> SPCX at $' + A.spot.toFixed(2) + ' (' + fmtC(A.spot * A.shares) + '). Flight 14 reached orbit on Sep 28. Your 14 picks play out in date order.'; }
+        if (seg === -1) { $('#fStep').textContent = 'Start · Dec 14, 2026 close'; $('#fCapn').innerHTML = '<b>Liftoff.</b> SPCX at $' + A.spot.toFixed(2) + ' (' + fmtC(A.spot * A.shares) + '). Flight 14 reached orbit on Sep 28. Your 14 picks play out in date order.'; }
         else if (seg < seq.length) { const e = seq[seg], pk = picks[e.id]; $('#fStep').innerHTML = (seg + 1) + ' / ' + seq.length + ' · ' + (/^date not set/i.test(e.date) ? 'date not set, placed ~' : '') + fmtMon(e.sort) + ' · <span class="tg ' + pk + ' on">' + pk.toUpperCase() + '</span>'; $('#fCapn').innerHTML = '<span class="fdate">' + e.date.split('(')[0].replace(/\.\s*$/, '') + '</span><b>' + e.title + '</b><br>' + e.o[pk]; }
         else { $('#fStep').textContent = 'Ending'; $('#fCapn').innerHTML = '<b>' + ENDS[k].title + '</b><br><span id="fEndNum"></span>'; }
         $('#fCapn').classList.toggle('top', seg === seq.length);
