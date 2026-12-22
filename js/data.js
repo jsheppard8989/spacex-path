@@ -46,7 +46,8 @@ window.SRC = {
   spacecom15launch: { t: 'Space.com, Nov 13, 2026: Flight 15 liftoff 4:47 p.m. CT; booster catch aborted (press)', u: 'https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-15-chopsticks-double-catch-super-heavy-ship' },
   sfn15: { t: 'Spaceflight Now: Flight 15 liftoff 4:47 p.m. CST Nov 13; ship catch 3:20 p.m. CST Nov 14; booster diverted (press)', u: 'https://spaceflightnow.com/2026/11/13/live-coverage-starship-flight-15-attempts-to-recover-full-vehicle-in-double-launch-pad-catch/' },
   sxlaunches: { t: 'SpaceX on X (Dec 21, 2026): Flight 16 payload deploy complete, all 24 Starlink V3 satellites in orbit', u: 'https://x.com/SpaceX/status/2135140756843069584' },
-  sxcatch16: { t: 'SpaceX on X (Dec 22, 2026): Mechazilla catches Starship; first time an orbital launch vehicle was fully recovered back on the launch pad', u: 'https://x.com/SpaceX/status/2135462114399494413' },
+  sxcatch16: { t: 'SpaceX on X (Dec 22, 2026): Mechazilla catches Starship', u: 'https://x.com/SpaceX/status/2135462114399494413' },
+  sxfull16: { t: 'SpaceX on X (Dec 22, 2026): Flight 16 marks the first time an orbital launch vehicle was fully recovered back on the launch pad', u: 'https://x.com/SpaceX/status/2135462210201907359' },
   q310q: { t: 'SpaceX Q3 2026 10-Q, filed Oct 22, 2026 (SEC EDGAR index)', u: 'https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/0001628280-26-066880-index.htm' }
 };
 
@@ -126,10 +127,10 @@ window.EVENTS = [
    factSrc: ['f15', 'spacecom15', 'spacecom15launch', 'sfn15'],
    o: { miss: 'Anomaly, or no Flight 15 by Dec 31. Every later gate slips.', neutral: 'Flies cleanly with ocean recoveries; no catch.', bull: 'Clean flight and recovered hardware: reuse is on the clock.' },
    confirm: 'Flight 15 (flown): ship catch confirmed; booster catch aborted (SpaceX, checked Nov 19, 2026)' },
- { id: 'G2', act: 3, gate: 2, theme: 'orbit', title: 'Gate 2: Starlink V3 deployment becomes routine (Flight 16)', date: 'Flown Monday, Dec 21, 2026: all 24 Starlink V3 satellites deployed; ship caught at Starbase Tuesday, Dec 22, 2026 (SpaceX, checked Dec 22, 2026)', sort: '2026-12-21', src: ['sxlaunches', 'sxcatch16', 'nsf', 'aishift'],
+ { id: 'G2', act: 3, gate: 2, theme: 'orbit', title: 'Gate 2: Starlink V3 deployment becomes routine (Flight 16)', date: 'Flown Monday, Dec 21, 2026: all 24 Starlink V3 satellites deployed; ship caught at Starbase Tuesday, Dec 22, 2026 (SpaceX, checked Dec 22, 2026)', sort: '2026-12-21', src: ['sxlaunches', 'sxcatch16', 'sxfull16', 'nsf', 'aishift'],
    group: 'near', w: 0.16, bucket: 'starship',
    fact: 'SpaceX expects up to <b>60 V3 satellites</b> per Starship launch, each designed for <b>1 Tbps</b> of downlink (prospectus). SpaceX says that is about <b>20x</b> a Falcon 9 load (press quoting SpaceX). Flight 16 lifted off from Starbase on Monday, Dec 21, 2026 at 3:14 p.m. CT after a Dec 20 scrub. SpaceX caught the Super Heavy booster, reached orbit and deployed all 24 Starlink V3 satellites (SpaceX on X). On Tuesday, Dec 22, 2026, after about 21 hours in orbit, the ship returned to Starbase and was caught by Mechazilla; SpaceX said the flight “marks the first time an orbital launch vehicle was fully recovered back on the launch pad” (SpaceX on X, checked Dec 22, 2026).',
-   factSrc: ['s424', 'spacecom', 'sxlaunches', 'sxcatch16'],
+   factSrc: ['s424', 'spacecom', 'sxlaunches', 'sxcatch16', 'sxfull16'],
    o: { miss: 'Mishap investigation pushes Starlink flights into mid-2027.', neutral: 'Flies, but cadence stays slow into 2027.', bull: 'Third operational V3 deployment; a regular cadence starts.' },
    confirm: 'Flight 16 (flown Dec 21): 24 V3 deployed, booster caught; ship caught at Starbase Dec 22 (SpaceX, checked Dec 22, 2026)' },
  { id: 'G3', act: 3, gate: 3, theme: 'launch', title: 'Gate 3: outside customers fly on Starship', date: 'Date not set', sort: '2027-09-01', src: ['q10'],
